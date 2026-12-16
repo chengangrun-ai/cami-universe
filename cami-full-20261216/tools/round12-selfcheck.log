@@ -1,0 +1,76 @@
+SERVICE OK 200 322153
+
+== 封面表情 ==
+  PASS 封面闲置肤色正常(blush=0)  expr=neutral
+  PASS 封面悬停固定 smile  expr=smile
+  PASS 封面点eye→shock  expr=shock zone=shock
+  PASS 封面点nose→ache  expr=ache zone=ache
+  PASS 封面点mouth→laugh  expr=laugh zone=laugh
+  PASS 封面点cheek→wink  expr=wink zone=wink
+  PASS 封面up拖→gaze-up  expr=gaze-up
+  PASS 封面down拖→gaze-down  expr=gaze-down
+  PASS 封面left拖→gaze-left  expr=gaze-left
+  PASS 封面right拖→gaze-right  expr=gaze-right
+  PASS 封面闲置3s随机切CORE(相邻不重复)  seq=['fear', 'neutral', 'closed', 'fear']
+  PASS 封面松手泛红归零  blush=0
+  PASS 封面离开泛红归零
+  PASS 切场景回封面不冻结暗红  blush=0 expr=neutral
+
+== 书架翻书穿页 ==
+  PASS 三本特殊书都有屏幕坐标  {'machine': (376, 490), 'creative': (634, 494), 'knowledge': (1354, 491)}
+  PASS 书架点machine进翻书穿页  opening=True hash=#/library
+  PASS 翻书可停表
+  PASS 穿页落到机械星球  #/planet/machine
+  PASS 书架点creative进翻书穿页  opening=True hash=#/library
+  PASS 书架点knowledge进翻书穿页  opening=True hash=#/library
+
+== 三星交互 ==
+  PASS machine 作品数 4  total=4
+  PASS machine running
+  PASS machine WASD 走路生效  Δ=0.0248
+  PASS machine 点地走 speed>0  speed=0.13
+  PASS machine hover建筑出名字  tipText='agent-reach'
+  PASS machine 走近弹作品卡
+  PASS machine × 一次点中即关且不重开  dismissed=0
+  PASS machine 关闭后能开新卡
+  PASS machine Esc 关闭
+  PASS machine 玫瑰可摘
+  PASS creative 作品数 8  total=8
+  PASS creative running
+  PASS creative WASD 走路生效  Δ=0.0340
+  PASS creative 点地走 speed>0  speed=0.13
+  PASS creative hover建筑出名字  tipText='公子简历作坊'
+  PASS creative 走近弹作品卡
+  PASS creative × 一次点中即关且不重开  dismissed=0
+  PASS creative 关闭后能开新卡
+  PASS creative Esc 关闭
+  PASS creative 玫瑰可摘
+  PASS knowledge 作品数 7  total=7
+  PASS knowledge running
+  PASS knowledge WASD 走路生效  Δ=0.0340
+  PASS knowledge 点地走 speed>0  speed=0.13
+  PASS knowledge hover建筑出名字  tipText='公子输入法 WordBridge'
+  PASS knowledge 走近弹作品卡
+  PASS knowledge × 一次点中即关且不重开  dismissed=0
+  PASS knowledge 关闭后能开新卡
+  PASS knowledge Esc 关闭
+  PASS knowledge 玫瑰可摘
+
+== 轨道 ==
+  PASS 轨道三球都在
+  PASS 轨道中心不再是黄球(含平面脸+光晕+环)  coreTypes=['Mesh:MeshBasicMaterial', 'Mesh:MeshBasicMaterial', 'Sprite:SpriteMaterial', 'Mesh:MeshBasicMaterial']
+  PASS 轨道星球可点(有屏幕坐标)
+  PASS 轨道 chip 切到星球  #/planet/machine
+
+== 手机 ==
+  PASS 手机横滑能翻页  page 1→2
+
+== 音效 ==
+  PASS 音效默认关  text='♪ 音效 关'
+  PASS 音效能打开  text='♪ 音效 开'
+  PASS 音效记住设置
+  PASS 音效能关回去  text='♪ 音效 关'
+
+===== 自检汇总 =====
+PASS 59 / FAIL 0
+console/HTTP/request errors: 0

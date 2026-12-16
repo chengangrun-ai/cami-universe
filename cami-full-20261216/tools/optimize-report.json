@@ -1,0 +1,398 @@
+{
+  "books_v2": {
+    "count": 12,
+    "before": 2131144,
+    "after": 1376928,
+    "rows": [
+      {
+        "file": "1984.webp",
+        "before": 159596,
+        "after": 94340
+      },
+      {
+        "file": "don-quixote.webp",
+        "before": 206927,
+        "after": 160218
+      },
+      {
+        "file": "hundred-years.webp",
+        "before": 234165,
+        "after": 156622
+      },
+      {
+        "file": "les-miserables.webp",
+        "before": 199268,
+        "after": 150050
+      },
+      {
+        "file": "little-prince.webp",
+        "before": 174353,
+        "after": 95894
+      },
+      {
+        "file": "lost-time.webp",
+        "before": 173347,
+        "after": 106898
+      },
+      {
+        "file": "norwegian-wood.webp",
+        "before": 163752,
+        "after": 100020
+      },
+      {
+        "file": "pride-precipice.webp",
+        "before": 174729,
+        "after": 106190
+      },
+      {
+        "file": "special-ai.webp",
+        "before": 147254,
+        "after": 88054
+      },
+      {
+        "file": "special-creative.webp",
+        "before": 160543,
+        "after": 94774
+      },
+      {
+        "file": "special-knowledge.webp",
+        "before": 152065,
+        "after": 88988
+      },
+      {
+        "file": "stranger.webp",
+        "before": 185145,
+        "after": 134880
+      }
+    ]
+  },
+  "works": {
+    "count": 19,
+    "before": 821256,
+    "after": 284810,
+    "rows": [
+      {
+        "file": "agent-reach.webp",
+        "before": 44688,
+        "after": 14438
+      },
+      {
+        "file": "camiai-programming-workflow.webp",
+        "before": 47421,
+        "after": 16596
+      },
+      {
+        "file": "cleanup-junk.webp",
+        "before": 45450,
+        "after": 15306
+      },
+      {
+        "file": "cv-studio.webp",
+        "before": 61425,
+        "after": 22742
+      },
+      {
+        "file": "deck-foundry-site.webp",
+        "before": 22220,
+        "after": 5906
+      },
+      {
+        "file": "gongzi-original.webp",
+        "before": 57124,
+        "after": 19918
+      },
+      {
+        "file": "gongzi-teaches-code-audit.webp",
+        "before": 47207,
+        "after": 16750
+      },
+      {
+        "file": "gongzi-teaches-code-debt.webp",
+        "before": 51999,
+        "after": 19258
+      },
+      {
+        "file": "gongzi-teaches-code-gain.webp",
+        "before": 42799,
+        "after": 13140
+      },
+      {
+        "file": "gongzi-teaches-code-help.webp",
+        "before": 46491,
+        "after": 16174
+      },
+      {
+        "file": "gongzi-teaches-code-review.webp",
+        "before": 52466,
+        "after": 19006
+      },
+      {
+        "file": "gongzi-teaches-code.webp",
+        "before": 45983,
+        "after": 15826
+      },
+      {
+        "file": "jimo.webp",
+        "before": 18956,
+        "after": 4198
+      },
+      {
+        "file": "lumastack-web.webp",
+        "before": 21381,
+        "after": 5482
+      },
+      {
+        "file": "mt5-ex5-fallback.webp",
+        "before": 48020,
+        "after": 17026
+      },
+      {
+        "file": "opensourceoss.webp",
+        "before": 32050,
+        "after": 10626
+      },
+      {
+        "file": "pindou-gongzi.webp",
+        "before": 68258,
+        "after": 25808
+      },
+      {
+        "file": "shanleme.webp",
+        "before": 33605,
+        "after": 14290
+      },
+      {
+        "file": "wordbridge.webp",
+        "before": 33713,
+        "after": 12320
+      }
+    ]
+  },
+  "gallery": {
+    "count": 23,
+    "before": 754486,
+    "after": 255888,
+    "rows": [
+      {
+        "file": "agent-reach-1.webp",
+        "before": 26379,
+        "after": 8350
+      },
+      {
+        "file": "agent-reach-2.webp",
+        "before": 26379,
+        "after": 8350
+      },
+      {
+        "file": "agent-reach-3.webp",
+        "before": 27762,
+        "after": 8602
+      },
+      {
+        "file": "camiai-programming-workflow-1.webp",
+        "before": 29128,
+        "after": 9412
+      },
+      {
+        "file": "camiai-programming-workflow-2.webp",
+        "before": 26379,
+        "after": 8350
+      },
+      {
+        "file": "camiai-programming-workflow-3.webp",
+        "before": 27762,
+        "after": 8602
+      },
+      {
+        "file": "cv-studio-1.webp",
+        "before": 37646,
+        "after": 13056
+      },
+      {
+        "file": "cv-studio-2.webp",
+        "before": 28269,
+        "after": 9512
+      },
+      {
+        "file": "gongzi-original-1.webp",
+        "before": 34557,
+        "after": 10908
+      },
+      {
+        "file": "gongzi-original-2.webp",
+        "before": 81952,
+        "after": 39592
+      },
+      {
+        "file": "gongzi-original-3.webp",
+        "before": 40597,
+        "after": 14872
+      },
+      {
+        "file": "opensourceoss-1.webp",
+        "before": 25618,
+        "after": 10976
+      },
+      {
+        "file": "opensourceoss-2.webp",
+        "before": 19078,
+        "after": 5876
+      },
+      {
+        "file": "opensourceoss-3.webp",
+        "before": 33007,
+        "after": 10630
+      },
+      {
+        "file": "pindou-gongzi-1.webp",
+        "before": 39666,
+        "after": 11020
+      },
+      {
+        "file": "pindou-gongzi-2.webp",
+        "before": 126002,
+        "after": 39926
+      },
+      {
+        "file": "pindou-gongzi-3.webp",
+        "before": 26573,
+        "after": 5954
+      },
+      {
+        "file": "shanleme-1.webp",
+        "before": 5327,
+        "after": 1464
+      },
+      {
+        "file": "shanleme-2.webp",
+        "before": 18302,
+        "after": 6312
+      },
+      {
+        "file": "shanleme-3.webp",
+        "before": 13856,
+        "after": 4230
+      },
+      {
+        "file": "wordbridge-1.webp",
+        "before": 21522,
+        "after": 6536
+      },
+      {
+        "file": "wordbridge-2.webp",
+        "before": 19955,
+        "after": 6434
+      },
+      {
+        "file": "wordbridge-3.webp",
+        "before": 18770,
+        "after": 6924
+      }
+    ]
+  },
+  "faces": {
+    "count": 18,
+    "before": 1117938,
+    "after": 362258,
+    "rows": [
+      {
+        "file": "face-ache.webp",
+        "before": 87574,
+        "after": 22664
+      },
+      {
+        "file": "face-angry.webp",
+        "before": 81882,
+        "after": 21786
+      },
+      {
+        "file": "face-blink.webp",
+        "before": 80756,
+        "after": 20866
+      },
+      {
+        "file": "face-closed.webp",
+        "before": 76870,
+        "after": 21468
+      },
+      {
+        "file": "face-fear.webp",
+        "before": 82080,
+        "after": 21946
+      },
+      {
+        "file": "face-gaze-down-left.webp",
+        "before": 36890,
+        "after": 17732
+      },
+      {
+        "file": "face-gaze-down-right.webp",
+        "before": 37092,
+        "after": 17276
+      },
+      {
+        "file": "face-gaze-down.webp",
+        "before": 42886,
+        "after": 20354
+      },
+      {
+        "file": "face-gaze-left.webp",
+        "before": 39812,
+        "after": 17894
+      },
+      {
+        "file": "face-gaze-right.webp",
+        "before": 36540,
+        "after": 16930
+      },
+      {
+        "file": "face-gaze-up-left.webp",
+        "before": 39906,
+        "after": 18146
+      },
+      {
+        "file": "face-gaze-up-right.webp",
+        "before": 37412,
+        "after": 17068
+      },
+      {
+        "file": "face-gaze-up.webp",
+        "before": 39310,
+        "after": 17824
+      },
+      {
+        "file": "face-laugh.webp",
+        "before": 80788,
+        "after": 22730
+      },
+      {
+        "file": "face-neutral.webp",
+        "before": 78312,
+        "after": 21462
+      },
+      {
+        "file": "face-shock.webp",
+        "before": 85614,
+        "after": 23132
+      },
+      {
+        "file": "face-smile.webp",
+        "before": 78228,
+        "after": 21954
+      },
+      {
+        "file": "face-wink.webp",
+        "before": 75986,
+        "after": 21026
+      }
+    ]
+  },
+  "planets/starmap": {
+    "before": 442795,
+    "after": 395524
+  },
+  "_total": {
+    "before": 5267619,
+    "after": 2675408
+  }
+}

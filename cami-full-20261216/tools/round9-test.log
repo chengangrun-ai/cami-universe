@@ -1,0 +1,73 @@
+PASS 封面脸能拖
+PASS 书架起来了  {'built': True, 'running': True, 'active': True, 'hover': None, 'shelfY': 0, 'camZ': 13, 'camX': 0, 'starmapOpacity': 0.96}
+PASS 星图透明度≥0.85  0.96
+PASS 相机在书架近景  13
+PASS 四件道具特写都能对焦  {'prince': True, 'rose': True, 'armillary': True, 'hourglass': True}
+PASS 三本特殊书都有屏幕坐标  {'machine': {'x': 125.42140319286474, 'y': 504.13646118556136}, 'creative': {'x': 1449.4793824022488, 'y': 671.2605417764902}, 'knowledge': {'x': 1474.5380430060222, 'y': 505.5923064011622}}
+PASS 进入翻书转场
+PASS 翻书可停表
+PASS 机械星 4 条作品  4
+PASS 机械星跑起来了
+PASS 机械星有玫瑰
+PASS 机械动作=扫描
+PASS 扫描时手臂/头在动  {'act': 'scan', 't': 0.1, 'armLx': -0.17, 'armRx': -0.87, 'armLz': 0.14, 'armRz': -0.33, 'legLx': 0, 'legRx': 0, 'headX': 0.05, 'headY': 0.47, 'rigY': 0.001, 'vis': {'scanRing': 0.5, 'holo': False, 'tool': False}}
+PASS 机械动作=操作设备
+PASS 走近作品弹内容卡  {'show': True, 'title': 'agent-reach', 'gal': 3, 'video': None}
+PASS 内容卡有画廊缩略图  {'show': True, 'title': 'agent-reach', 'gal': 3, 'video': None}
+PASS 无视频数据时不加载 video  {'show': True, 'title': 'agent-reach', 'gal': 3, 'video': None}
+PASS 机械玫瑰可摘
+PASS 玫瑰进度 1/3
+PASS 从星球回书架
+PASS 创意星 8 条作品  8
+PASS 创意星有玫瑰
+PASS 创意动作=拍摄
+PASS 拍摄有闪光/相机
+PASS 创意动作=绘画
+PASS 绘画有笔和调色盘
+PASS 创意作品卡有画廊
+PASS 玫瑰进度 2/3
+PASS 知识星 7 条作品  7
+PASS 知识星有玫瑰
+PASS 知识动作=阅读
+PASS 阅读时书在手上
+PASS 知识动作=记录
+PASS 记录时有本子
+PASS 知识动作=观星
+PASS 观星时有望远镜/星图
+PASS 三朵玫瑰集齐  {'roses': 3, 'all': True, 'seen': {'machine': 1, 'creative': 1, 'knowledge': 0}}
+PASS 集齐后自动开故事
+PASS 轨道空间起来了  {'built': True, 'running': True, 'cam': [4.79, 3.34, 7.82], 'planets': [{'key': 'machine', 'scale': 1}, {'key': 'creative', 'scale': 1}, {'key': 'knowledge', 'scale': 1}], 'roses': 3, 'seen': 2, 'coreTypes': ['Mesh:MeshBasicMaterial', 'LineSegments:LineBasicMaterial']}
+PASS 三颗球都在轨道里  {'built': True, 'running': True, 'cam': [4.79, 3.34, 7.82], 'planets': [{'key': 'machine', 'scale': 1}, {'key': 'creative', 'scale': 1}, {'key': 'knowledge', 'scale': 1}], 'roses': 3, 'seen': 2, 'coreTypes': ['Mesh:MeshBasicMaterial', 'LineSegments:LineBasicMaterial']}
+PASS 轨道三球可点
+PASS 轨道 chip 能切星球  #/planet/machine
+PASS 轨道能回图书馆
+FAIL 音效默认关
+PASS 音效能打开
+PASS 音效开关记住设置
+PASS 音效能关回去
+PASS 19 条作品没丢  19
+PASS 手机封面 face 62vw  62
+PASS 手机封面 hero 24vw  24
+PASS 手机书架起来了
+PASS 手机不再把整排缩 0.6  {'built': True, 'running': True, 'active': True, 'hover': None, 'shelfY': 0, 'camZ': 21.5, 'camX': 0, 'starmapOpacity': 0.96}
+PASS 手机默认中间 5 本书  {'mobile': True, 'page': 1, 'wantX': 0, 'camX': 0, 'labels': ['堂吉诃德', '小王子', '百年孤独', '追忆似水年华', '局外人'], 'keys': []}
+PASS 手机横滑能翻到右侧  {'mobile': True, 'page': 2, 'wantX': 5.05, 'camX': 1.4, 'labels': ['挪威的森林', '知识之书', '创意之书'], 'keys': ['knowledge', 'creative']}
+PASS 右侧能滑到知识/创意  {'mobile': True, 'page': 2, 'wantX': 5.05, 'camX': 1.85, 'labels': ['挪威的森林', '知识之书', '创意之书'], 'keys': ['knowledge', 'creative']}
+PASS 手机箭头能翻到左侧机械  {'mobile': True, 'page': 0, 'wantX': -4.65, 'camX': 0.62, 'labels': ['机械之书', '悲惨世界', '傲慢与偏见', '1984'], 'keys': ['machine']}
+PASS 左侧机械书在屏内可点  {'x': 90.58272662292177, 'y': 449.47423010800276}
+PASS 手机点特殊书能进机械星  #/planet/machine
+PASS 手机轨道也起得来  {'built': True, 'running': True, 'cam': [13.23, 8.33, 21.58], 'planets': [{'key': 'machine', 'scale': 1}, {'key': 'creative', 'scale': 1}, {'key': 'knowledge', 'scale': 1}], 'roses': 0, 'seen': 0, 'coreTypes': ['Mesh:MeshBasicMaterial', 'LineSegments:LineBasicMaterial']}
+PASS 手机轨道镜头退远（不裁球）  [13.23, 8.33, 21.58]
+PASS 发布版没有裸露 __ 全局
+PASS CDN 挂了 three 走本地  {'three': '134', 'gsap': '3.12.5', 'built': True}
+PASS CDN 挂了 gsap 走本地  {'three': '134', 'gsap': '3.12.5', 'built': True}
+PASS CDN 挂了书架仍能建  {'three': '134', 'gsap': '3.12.5', 'built': True}
+PASS CDN 兜底没有页面脚本报错
+PASS 运行期完全不请求外网 CDN
+PASS 画廊 23 张都还在  23
+
+--- console errors: 1 ---
+ E [desktop] The AudioContext encountered an error from the audio device or the WebAudio renderer.
+--- bad responses: 0 ---
+--- failed requests: 0 ---
+FAILS: ['音效默认关']

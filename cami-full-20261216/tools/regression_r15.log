@@ -1,0 +1,81 @@
+PASS 封面脸能拖
+PASS 书架起来了  {'built': True, 'running': True, 'active': True, 'hover': None, 'shelfY': 0, 'camZ': 13, 'camX': 0, 'starmapOpacity': 0.96}
+PASS 星图透明度≥0.85  0.96
+PASS 相机在书架近景  13
+PASS 四件道具特写都能对焦  {'prince': True, 'rose': True, 'armillary': True, 'hourglass': True}
+PASS 三本特殊书都有屏幕坐标  {'machine': {'x': 375.52716137948005, 'y': 490.3020009041228}, 'creative': {'x': 634.0192873133582, 'y': 494.09576552293134}, 'knowledge': {'x': 1353.6842200259084, 'y': 491.25098839005835}}
+PASS 进入翻书转场
+PASS 翻书可停表
+PASS 机械星 4 条作品  4
+PASS 机械星跑起来了
+PASS 机械星有玫瑰
+PASS 机械动作=扫描
+PASS 扫描时手臂/头在动  {'act': 'scan', 't': 0.1, 'armLx': -0.74, 'armRx': -0.56, 'armLz': 0.14, 'armRz': -0.14, 'legLx': 0, 'legRx': 0, 'headX': 0.26, 'headY': 0.2, 'rigY': 0.001, 'vis': {'scanRing': 0.5, 'holo': True, 'tool': False}}
+PASS 机械动作=操作设备
+PASS 走近作品弹内容卡  {'show': True, 'title': 'agent-reach', 'gal': 3, 'video': None}
+PASS 内容卡有画廊缩略图  {'show': True, 'title': 'agent-reach', 'gal': 3, 'video': None}
+PASS 无视频数据时不加载 video  {'show': True, 'title': 'agent-reach', 'gal': 3, 'video': None}
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\vibe C工作项目\数字宇宙\tools\test_universe.py", line 97, in <module>
+    pg.click("#pcardClose"); pg.wait_for_timeout(300)
+    ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\DoubaoWork\User Data\sandbox_runtime\bases\fa694f517e5995233c80a9a8db5212c2\python\Lib\site-packages\playwright\sync_api\_generated.py", line 16300, in click
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.click(
+        ^^^^^^^^^^^^^^^^^^^^^
+    ...<12 lines>...
+        )
+        ^
+    )
+    ^
+  File "C:\Users\Administrator\AppData\Local\DoubaoWork\User Data\sandbox_runtime\bases\fa694f517e5995233c80a9a8db5212c2\python\Lib\site-packages\playwright\_impl\_sync_base.py", line 124, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\Administrator\AppData\Local\DoubaoWork\User Data\sandbox_runtime\bases\fa694f517e5995233c80a9a8db5212c2\python\Lib\site-packages\playwright\_impl\page.py", line 1125, in click
+    return await self._main_frame.click(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<12 lines>...
+    )
+    ^
+  File "C:\Users\Administrator\AppData\Local\DoubaoWork\User Data\sandbox_runtime\bases\fa694f517e5995233c80a9a8db5212c2\python\Lib\site-packages\playwright\_impl\frame.py", line 587, in click
+    return await self._channel.click(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<13 lines>...
+    )
+    ^
+  File "C:\Users\Administrator\AppData\Local\DoubaoWork\User Data\sandbox_runtime\bases\fa694f517e5995233c80a9a8db5212c2\python\Lib\site-packages\playwright\_impl\channel_owner.py", line 387, in finish
+    raise e from None
+  File "C:\Users\Administrator\AppData\Local\DoubaoWork\User Data\sandbox_runtime\bases\fa694f517e5995233c80a9a8db5212c2\python\Lib\site-packages\playwright\_impl\channel_owner.py", line 352, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\DoubaoWork\User Data\sandbox_runtime\bases\fa694f517e5995233c80a9a8db5212c2\python\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TimeoutError: Page.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#pcardClose")
+    - locator resolved to <button class="close" id="pcardClose">×</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <button id="actUnique" data-act="unique">扫描 / 操作</button> from <div id="charActions" class="char-actions">…</div> subtree intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <button id="actUnique" data-act="unique">扫描 / 操作</button> from <div id="charActions" class="char-actions">…</div> subtree intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    27 × waiting for element to be visible, enabled and stable
+       - element is visible, enabled and stable
+       - scrolling into view if needed
+       - done scrolling
+       - <button id="actUnique" data-act="unique">扫描 / 操作</button> from <div id="charActions" class="char-actions">…</div> subtree intercepts pointer events
+     - retrying click action
+       - waiting 500ms
+

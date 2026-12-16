@@ -1,0 +1,14 @@
+warning: 1 reference(s) in the payload could not be published; the published pages will be missing them (broken styles, scripts or images):
+  assets/vendor/three.min.js: 2 reference(s) are computed at run time and cannot be followed
+  hint: a URL built at run time cannot be followed; publish the whole directory with --dir if the page needs those files
+publishing to app app_17jfsp5mj45 (from --app-id)
+{
+  "ok": false,
+  "identity": "user",
+  "error": {
+    "type": "internal",
+    "subtype": "invalid_response",
+    "message": "API returned an invalid JSON response: response parse error: invalid character 'e' looking for beginning of value (body: ext err：parse temporary token from Authorization failed: temporary token expired)",
+    "hint": "The endpoint may have returned an empty or non-standard JSON body. If it returns a file, rerun with --output."
+  }
+}

@@ -1,0 +1,380 @@
+[
+ {
+  "repo": "agent-reach",
+  "desc": "【跨平台调研】一次查清一个话题：零配置起步，多通道并行检索，把散在各处的说法收成一份结论. Contribute to chengangrun-ai/agent-reach development by creating an account on GitHub.",
+  "lang": "",
+  "note": "",
+  "readme_len": 2344,
+  "imgs": [
+   "img_1.png",
+   "img_2.png",
+   "img_3.png",
+   "img_4.png",
+   "img_5.png"
+  ],
+  "img_urls": [
+   "https://raw.githubusercontent.com/chengangrun-ai/agent-reach/HEAD/screenshots/hero.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/agent-reach/main/screenshots/hero.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/cleanup-junk/main/screenshots/hero.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/mt5-ex5-fallback/main/screenshots/hero.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/camiai-programming-workflow/main/screenshots/hero.png"
+  ]
+ },
+ {
+  "repo": "camiai-programming-workflow",
+  "desc": "camiAI 编程全流程：跨产品 MVP 规划、Demo、技术方案、实现与人工验收工作流 Skill。 - chengangrun-ai/camiai-programming-workflow",
+  "lang": "",
+  "note": "",
+  "readme_len": 3912,
+  "imgs": [
+   "img_1.png",
+   "img_2.png",
+   "img_3.png",
+   "img_4.png",
+   "img_5.png"
+  ],
+  "img_urls": [
+   "https://raw.githubusercontent.com/chengangrun-ai/camiai-programming-workflow/HEAD/screenshots/hero.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/agent-reach/main/screenshots/hero.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/cleanup-junk/main/screenshots/hero.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/mt5-ex5-fallback/main/screenshots/hero.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/camiai-programming-workflow/main/screenshots/hero.png"
+  ]
+ },
+ {
+  "repo": "cleanup-junk",
+  "desc": "Windows 垃圾清理助手：先扫描出报告，确认后才清理，删除一律进回收站，不碰个人目录。仅支持 Windows - chengangrun-ai/cleanup-junk",
+  "lang": "",
+  "note": "",
+  "readme_len": 2241,
+  "imgs": [
+   "img_1.png",
+   "img_2.png",
+   "img_3.png",
+   "img_4.png",
+   "img_5.png"
+  ],
+  "img_urls": [
+   "https://raw.githubusercontent.com/chengangrun-ai/cleanup-junk/HEAD/screenshots/hero.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/agent-reach/main/screenshots/hero.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/cleanup-junk/main/screenshots/hero.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/mt5-ex5-fallback/main/screenshots/hero.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/camiai-programming-workflow/main/screenshots/hero.png"
+  ]
+ },
+ {
+  "repo": "cv-studio",
+  "desc": "一份数据四套版式六道体检的简历工具 · 网页端 + MCP 服务器，零依赖. Contribute to chengangrun-ai/cv-studio development by creating an account on GitHub.",
+  "lang": "",
+  "note": "",
+  "readme_len": 2761,
+  "imgs": [
+   "img_1.png",
+   "img_2.png"
+  ],
+  "img_urls": [
+   "https://raw.githubusercontent.com/chengangrun-ai/cv-studio/HEAD/docs/preview.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/cv-studio/HEAD/docs/skins.png"
+  ]
+ },
+ {
+  "repo": "deck-foundry-site",
+  "desc": "Deck Foundry static template shop. Contribute to chengangrun-ai/deck-foundry-site development by creating an account on GitHub.",
+  "lang": "",
+  "note": "",
+  "readme_len": 0,
+  "imgs": [],
+  "img_urls": []
+ },
+ {
+  "repo": "gongzi-original",
+  "desc": "任意风格的参考图 → 一套原创拼豆图纸：15 个风格包 / 85 个造型 / 18 个构图，出图质量打分择优 + 原创性核查 - chengangrun-ai/gongzi-original",
+  "lang": "",
+  "note": "",
+  "readme_len": 4820,
+  "imgs": [
+   "img_1.png",
+   "img_2.png",
+   "img_3.png",
+   "img_4.png",
+   "img_5.png"
+  ],
+  "img_urls": [
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-original/HEAD/screenshots/overview-deepsea.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-original/HEAD/screenshots/chart-moon.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-original/HEAD/screenshots/overview-ukiyoe.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-original/HEAD/screenshots/overview-ink.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-original/HEAD/screenshots/art-octopus.png"
+  ]
+ },
+ {
+  "repo": "gongzi-teaches-code",
+  "desc": "【懒人模式·最简方案】写代码前先问一句：这段代码真的需要写吗？主技能 + 五个配套技能. Contribute to chengangrun-ai/gongzi-teaches-code development by creating an account on GitHub.",
+  "lang": "",
+  "note": "",
+  "readme_len": 3301,
+  "imgs": [
+   "img_1.png",
+   "img_2.png",
+   "img_3.png",
+   "img_4.png",
+   "img_5.png",
+   "img_6.png"
+  ],
+  "img_urls": [
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code/HEAD/screenshots/01-main.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code/HEAD/screenshots/02-review.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code/HEAD/screenshots/03-audit.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code/HEAD/screenshots/04-debt.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code/HEAD/screenshots/05-gain.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code/HEAD/screenshots/06-help.png"
+  ]
+ },
+ {
+  "repo": "gongzi-teaches-code-audit",
+  "desc": "【全仓过度设计审计】整仓扫描，按能砍掉多少排名输出。公子教代码做事系列 · 基于 Ponytail MIT 改写 - chengangrun-ai/gongzi-teaches-code-audit",
+  "lang": "",
+  "note": "",
+  "readme_len": 2542,
+  "imgs": [
+   "img_1.png",
+   "img_2.png",
+   "img_3.png",
+   "img_4.png",
+   "img_5.png",
+   "img_6.png"
+  ],
+  "img_urls": [
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code-audit/HEAD/screenshots/hero.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code/main/screenshots/01-main.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code/main/screenshots/02-review.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code/main/screenshots/04-debt.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code/main/screenshots/05-gain.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code/main/screenshots/06-help.png"
+  ]
+ },
+ {
+  "repo": "gongzi-teaches-code-debt",
+  "desc": "【技术债账本】把代码里所有 ponytail: 简化注释收集成一张表。公子教代码做事系列 · 基于 Ponytail MIT 改写 - chengangrun-ai/gongzi-teaches-code-debt",
+  "lang": "",
+  "note": "",
+  "readme_len": 2704,
+  "imgs": [
+   "img_1.png",
+   "img_2.png",
+   "img_3.png",
+   "img_4.png",
+   "img_5.png",
+   "img_6.png"
+  ],
+  "img_urls": [
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code-debt/HEAD/screenshots/hero.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code/main/screenshots/01-main.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code/main/screenshots/02-review.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code/main/screenshots/03-audit.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code/main/screenshots/05-gain.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code/main/screenshots/06-help.png"
+  ]
+ },
+ {
+  "repo": "gongzi-teaches-code-gain",
+  "desc": "【效果看板】官方基准测试中位数：代码更少、成本更低、速度更快。公子教代码做事系列 · 基于 Ponytail MIT 改写 - chengangrun-ai/gongzi-teaches-code-gain",
+  "lang": "",
+  "note": "",
+  "readme_len": 2529,
+  "imgs": [
+   "img_1.png",
+   "img_2.png",
+   "img_3.png",
+   "img_4.png",
+   "img_5.png",
+   "img_6.png"
+  ],
+  "img_urls": [
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code-gain/HEAD/screenshots/hero.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code/main/screenshots/01-main.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code/main/screenshots/02-review.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code/main/screenshots/03-audit.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code/main/screenshots/04-debt.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code/main/screenshots/06-help.png"
+  ]
+ },
+ {
+  "repo": "gongzi-teaches-code-help",
+  "desc": "【速查卡】一次性列出 ponytail 全部模式、技能和命令。公子教代码做事系列 · 基于 Ponytail MIT 改写 - chengangrun-ai/gongzi-teaches-code-help",
+  "lang": "",
+  "note": "",
+  "readme_len": 3229,
+  "imgs": [
+   "img_1.png",
+   "img_2.png",
+   "img_3.png",
+   "img_4.png",
+   "img_5.png",
+   "img_6.png"
+  ],
+  "img_urls": [
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code-help/HEAD/screenshots/hero.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code/main/screenshots/01-main.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code/main/screenshots/02-review.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code/main/screenshots/03-audit.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code/main/screenshots/04-debt.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code/main/screenshots/05-gain.png"
+  ]
+ },
+ {
+  "repo": "gongzi-teaches-code-review",
+  "desc": "【过度设计审查】只看哪些可以删，一行一条，给出 net: -N 行。公子教代码做事系列 · 基于 Ponytail MIT 改写 - chengangrun-ai/gongzi-teaches-code-review",
+  "lang": "",
+  "note": "",
+  "readme_len": 2980,
+  "imgs": [
+   "img_1.png",
+   "img_2.png",
+   "img_3.png",
+   "img_4.png",
+   "img_5.png",
+   "img_6.png"
+  ],
+  "img_urls": [
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code-review/HEAD/screenshots/hero.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code/main/screenshots/01-main.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code/main/screenshots/03-audit.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code/main/screenshots/04-debt.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code/main/screenshots/05-gain.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/gongzi-teaches-code/main/screenshots/06-help.png"
+  ]
+ },
+ {
+  "repo": "jimo",
+  "desc": "积木堆：413 个界面组件、600 个区块与应用界面、15 套落地页模板，源码全在本地. Contribute to chengangrun-ai/jimo development by creating an account on GitHub.",
+  "lang": "",
+  "note": "",
+  "readme_len": 5170,
+  "imgs": [],
+  "img_urls": []
+ },
+ {
+  "repo": "lumastack-web",
+  "desc": "叠光 LumaStack · 口播视频动效层网页工作台. Contribute to chengangrun-ai/lumastack-web development by creating an account on GitHub.",
+  "lang": "",
+  "note": "",
+  "readme_len": 2545,
+  "imgs": [],
+  "img_urls": []
+ },
+ {
+  "repo": "mt5-ex5-fallback",
+  "desc": "【MT5 EA 编译兜底】WorkBuddy 沙箱编不出 .ex5 时（0xC0000139 / 安装包被拦 / mt5ea 需认证），改用一键本地编译脚本交付 - chengangrun-ai/mt5-ex5-fallback",
+  "lang": "",
+  "note": "",
+  "readme_len": 2534,
+  "imgs": [
+   "img_1.png",
+   "img_2.png",
+   "img_3.png",
+   "img_4.png",
+   "img_5.png"
+  ],
+  "img_urls": [
+   "https://raw.githubusercontent.com/chengangrun-ai/mt5-ex5-fallback/HEAD/screenshots/hero.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/agent-reach/main/screenshots/hero.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/cleanup-junk/main/screenshots/hero.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/mt5-ex5-fallback/main/screenshots/hero.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/camiai-programming-workflow/main/screenshots/hero.png"
+  ]
+ },
+ {
+  "repo": "opensourceoss",
+  "desc": "开源 Open Source —— 交易领域的极致开源网站：免费 TV 指标 · 量化信号 · 一周集训课 · 安卓 APP（展示与介绍仓库） - chengangrun-ai/opensourceoss",
+  "lang": "",
+  "note": "",
+  "readme_len": 4977,
+  "imgs": [
+   "img_1.jpg",
+   "img_2.png",
+   "img_3.png",
+   "img_4.png",
+   "img_5.png",
+   "img_6.png",
+   "img_7.png",
+   "img_8.png"
+  ],
+  "img_urls": [
+   "https://raw.githubusercontent.com/chengangrun-ai/opensourceoss/HEAD/docs/banner.jpg",
+   "https://raw.githubusercontent.com/chengangrun-ai/opensourceoss/HEAD/docs/screenshots/01-home-desktop.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/opensourceoss/HEAD/docs/screenshots/02-indicators.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/opensourceoss/HEAD/docs/screenshots/03-quant.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/opensourceoss/HEAD/docs/screenshots/04-teachers.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/opensourceoss/HEAD/docs/screenshots/05-academy.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/opensourceoss/HEAD/docs/screenshots/06-brokers.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/opensourceoss/HEAD/docs/screenshots/07-download.png"
+  ]
+ },
+ {
+  "repo": "pindou-gongzi",
+  "desc": "把任何图片变成能卖的拼豆图纸：3792宽/36px格/色号15px 对齐线上规格 + 矢量交付包 + 在线版免安装 - chengangrun-ai/pindou-gongzi",
+  "lang": "",
+  "note": "",
+  "readme_len": 7566,
+  "imgs": [
+   "img_1.png",
+   "img_2.png",
+   "img_3.png",
+   "img_4.png",
+   "img_5.png"
+  ],
+  "img_urls": [
+   "https://raw.githubusercontent.com/chengangrun-ai/pindou-gongzi/HEAD/screenshots/card-compare.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/pindou-gongzi/HEAD/screenshots/chart-1to1.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/pindou-gongzi/HEAD/screenshots/card-original.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/pindou-gongzi/HEAD/screenshots/card-bead.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/pindou-gongzi/HEAD/screenshots/chart-full.png"
+  ]
+ },
+ {
+  "repo": "shanleme",
+  "desc": "删了么 — swipe your camera roll clean: left to delete, right to keep, up to star. An Expo / React Native app. (Real deletion isn&#39;t wired up yet.) - chengangrun-ai/shanleme",
+  "lang": "",
+  "note": "",
+  "readme_len": 2428,
+  "imgs": [
+   "img_1.png",
+   "img_2.png",
+   "img_3.png",
+   "img_4.png"
+  ],
+  "img_urls": [
+   "https://raw.githubusercontent.com/chengangrun-ai/shanleme/HEAD/screenshots/01-home.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/shanleme/HEAD/screenshots/02-months.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/shanleme/HEAD/screenshots/03-swipe.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/shanleme/HEAD/screenshots/04-review.png"
+  ]
+ },
+ {
+  "repo": "wordbridge",
+  "desc": "打字即学英语：打拼音出中文，候选旁挂英文释义+音标+等级标签。10.9 万条词库，离线免费开源。. Contribute to chengangrun-ai/wordbridge development by creating an account on GitHub.",
+  "lang": "",
+  "note": "",
+  "readme_len": 3326,
+  "imgs": [
+   "img_1.png",
+   "img_2.png",
+   "img_3.png"
+  ],
+  "img_urls": [
+   "https://raw.githubusercontent.com/chengangrun-ai/wordbridge/HEAD/assets/preview.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/wordbridge/HEAD/assets/preview-context.png",
+   "https://raw.githubusercontent.com/chengangrun-ai/wordbridge/HEAD/assets/gongzi.png"
+  ]
+ },
+ {
+  "repo": "chengangrun-ai",
+  "desc": "Cami · 把重复劳动变成一条命令. Contribute to chengangrun-ai/chengangrun-ai development by creating an account on GitHub.",
+  "lang": "",
+  "note": "",
+  "readme_len": 5400,
+  "imgs": [],
+  "img_urls": []
+ }
+]
